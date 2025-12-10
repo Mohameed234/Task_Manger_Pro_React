@@ -1,0 +1,167 @@
+المرحلة الأولى: تأسيس React صح (بس مش مبتدئ قوي)
+1) Dashboard لإدارة المهام (Task Manager Pro)
+
+مش Todo بسيط، لأ حاجة شبه اللي في الشركات.
+
+المميزات اللي تنفذها:
+
+CRUD كامل (إضافة / تعديل / حذف / عرض)
+
+فلترة بالـ Status (Pending / In Progress / Done)
+
+بحث بالاسم
+
+حفظ البيانات في localStorage
+
+استخدام:
+
+useState
+
+useEffect
+
+Props & Components صح
+
+هتتعلم:
+
+Component structure
+
+State management الأساسي
+
+Reusability
+
+2) نظام تسجيل دخول وهمي (Auth UI Project)
+
+مش Backend حقيقي، بس realistic جدًا.
+
+المميزات:
+
+صفحة Login / Register
+
+Validation بـ (Formik + Yup)
+
+Fake API باستخدام json-server
+
+حماية Routes باستخدام Protected Routes
+
+هتتعلم:
+
+React Router
+
+Form handling
+
+Auth flow
+
+المرحلة الثانية: شغل شبه حقيقي
+3) E-commerce Admin Panel
+
+ده مشروع قوي جدًا في الـ Portfolio.
+
+الفكرة:
+لوحة تحكم لإدارة منتجات.
+
+المميزات:
+
+عرض المنتجات في Table
+
+Pagination
+
+Search + Filters
+
+إضافة/تعديل منتج
+
+رفع صور للمنتج
+
+API وهمي بـ json-server
+
+هتتعلم:
+
+Separation of concerns
+
+Handling files
+
+Structuring bigger app
+
+4) Real-life Booking System UI
+
+بما إنك شغال على مشاريع حجز قبل كده، ده هيبقى ممتاز بالنسبة لك.
+
+الفكرة:
+واجهة React لنظام حجز (غرف – مواعيد – خدمات)
+
+المميزات:
+
+Calendar view
+
+Time slots
+
+Dynamic price calculation
+
+Component composition قوي
+
+المرحلة الثالثة: مستوى شغل شركات فعلًا
+5) Project Management System (زي Trello صغير)
+
+ده من أحسن المشاريع اللي تحطها في الـ CV.
+
+المميزات:
+
+Boards
+
+Columns (To do – In Progress – Done)
+
+Drag & Drop (باستخدام react-beautiful-dnd)
+
+State Management بـ Context API أو Zustand
+
+6) React + Laravel Full Stack App (ميزة ليك جدًا)
+
+استغل إنك شاطر Laravel 🔥
+
+الفكرة:
+React Frontend + Laravel Backend API
+
+مثال مشاريع:
+
+Inventory System
+
+Hotel Reservation Frontend
+
+Helpdesk System
+
+هتتعلم:
+
+JWT Auth
+
+Axios
+
+CORS
+
+Real API integration
+
+الترتيب الصح اللي تمشي بيه
+
+امشي بالترتيب ده:
+
+Task Manager Pro
+
+Auth UI Project
+
+E-commerce Admin Panel
+
+Booking System UI
+
+Project Management System
+
+React + Laravel Full Stack
+
+نصيحة مهمة بقى ليك بصراحة
+
+إنت عندك already خبرة Backend و Laravel، وده يخليك متفوق جدًا كمطوّر React لو ركزت على:
+
+Clean UI
+
+Component structure
+
+Proper state management
+
+مش محتاج تبدأ من الصفر زي المبتدئين.
